@@ -1,0 +1,1 @@
+scrapy crawl imoveis_spider -o imoveis_cotia.csv
