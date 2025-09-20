@@ -1,5 +1,7 @@
 import scrapy
 import re
+import sys
+import argparse
 from scrapy.crawler import CrawlerProcess
 
 
@@ -23,6 +25,12 @@ class ImoveisCaixaSpider(scrapy.Spider):
     # URLs dos endpoints
     api_busca_url = 'https://venda-imoveis.caixa.gov.br/sistema/carregaPesquisaImoveis.asp'
     api_lista_url = 'https://venda-imoveis.caixa.gov.br/sistema/carregaListaImoveis.asp'
+    api_cidades_url = 'https://venda-imoveis.caixa.gov.br/sistema/carregaListaCidades.asp'
+
+    def __init__(self, cidade_nome=None, *args, **kwargs):
+        super(ImoveisCaixaSpider, self).__init__(*args, **kwargs)
+        self.cidade_nome = cidade_nome or 'COTIA'  # Default para Cotia
+        self.cidade_codigo = None
 
     # Headers para simular a requisição de um navegador
     headers = {
@@ -41,7 +49,80 @@ class ImoveisCaixaSpider(scrapy.Spider):
     }
 
     async def start(self):
-        # Primeiro vamos acessar a página inicial para estabelecer sessão
+        # Primeiro vamos buscar o código da cidade
+        self.logger.info(f"Buscando código para a cidade: {self.cidade_nome}")
+        
+        yield scrapy.FormRequest(
+            url=self.api_cidades_url,
+            headers={
+                'Accept': '*/*',
+                'Accept-Language': 'pt-BR,pt;q=0.9,en-US;q=0.8,en;q=0.7',
+                'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+                'Origin': 'https://venda-imoveis.caixa.gov.br',
+                'Referer': 'https://venda-imoveis.caixa.gov.br/sistema/busca-imovel.asp',
+                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
+                'X-Requested-With': 'XMLHttpRequest'
+            },
+            formdata={
+                'cmb_estado': 'SP',
+                'cmb_cidade': '9859',  # Código de SP como base
+                'cmb_tp_venda': '',
+                'cmb_tp_imovel': 'Selecione',
+                'cmb_area_util': 'Selecione',
+                'cmb_faixa_vlr': 'Selecione',
+                'cmb_quartos': 'Selecione',
+                'cmb_vg_garagem': 'Selecione',
+                'strValorSimulador': '',
+                'strAceitaFGTS': '',
+                'strAceitaFinanciamento': ''
+            },
+            callback=self.parse_cidades,
+            errback=self.handle_error
+        )
+
+    def parse_cidades(self, response):
+        self.logger.info(f"Status code da busca de cidades: {response.status}")
+        
+        if response.status != 200:
+            self.logger.error(f"Erro ao buscar cidades: {response.status}")
+            return
+        
+        # Procurar o código da cidade na resposta
+        cidade_encontrada = False
+        
+        # A resposta vem toda em uma linha, então vamos usar split por <br> ou regex diretamente
+        todas_cidades = re.findall(r"<option value='(\d+)'>([^<]+)<br>", response.text)
+        
+        self.logger.info(f"Total de cidades encontradas: {len(todas_cidades)}")
+        
+        for codigo, nome_cidade in todas_cidades:
+            nome_cidade = nome_cidade.strip()
+            
+            # Comparação exata do nome da cidade (case insensitive)
+            if nome_cidade.upper() == self.cidade_nome.upper():
+                self.cidade_codigo = codigo
+                self.logger.info(f"MATCH! Cidade encontrada: {nome_cidade} (Código: {self.cidade_codigo})")
+                cidade_encontrada = True
+                break
+        
+        if not cidade_encontrada:
+            self.logger.error(f"Cidade '{self.cidade_nome}' não encontrada!")
+            self.logger.info("Cidades disponíveis que contém o termo buscado:")
+            cidades_similares = []
+            
+            for codigo, nome_cidade in todas_cidades:
+                nome_cidade = nome_cidade.strip()
+                if codigo != '' and self.cidade_nome.upper() in nome_cidade.upper():
+                    cidades_similares.append((nome_cidade, codigo))
+            
+            if cidades_similares:
+                for nome, codigo in cidades_similares:
+                    self.logger.info(f"  {nome} (Código: {codigo})")
+            else:
+                self.logger.info("Nenhuma cidade similar encontrada. Use --listar-cidades para ver todas as opções.")
+            return
+        
+        # Agora acessar a página inicial para estabelecer sessão
         initial_url = 'https://venda-imoveis.caixa.gov.br/sistema/busca-imovel.asp'
         yield scrapy.Request(
             url=initial_url,
@@ -60,10 +141,10 @@ class ImoveisCaixaSpider(scrapy.Spider):
     def start_search(self, response):
         self.logger.info(f"Página inicial carregada com status: {response.status}")
         
-        # Agora fazemos a primeira requisição de busca
+        # Agora fazemos a primeira requisição de busca com a cidade dinâmica
         form_data_busca = {
             'hdn_estado': 'SP',
-            'hdn_cidade': '9262',  # Código de Cotia
+            'hdn_cidade': self.cidade_codigo,  # Código dinâmico da cidade
             'hdn_bairro': '',
             'hdn_tp_venda': '',
             'hdn_tp_imovel': 'Selecione',
@@ -75,6 +156,8 @@ class ImoveisCaixaSpider(scrapy.Spider):
             'strAceitaFGTS': '',
             'strAceitaFinanciamento': ''
         }
+
+        self.logger.info(f"Buscando imóveis para {self.cidade_nome} (código: {self.cidade_codigo})")
 
         yield scrapy.FormRequest(
             url=self.api_busca_url,
@@ -232,11 +315,67 @@ class ImoveisCaixaSpider(scrapy.Spider):
 
 
 if __name__ == '__main__':
+    # Configurar argumentos de linha de comando
+    parser = argparse.ArgumentParser(description='Scrapy para imóveis da Caixa Econômica Federal')
+    parser.add_argument('--cidade', '-c', 
+                       default='COTIA',
+                       help='Nome da cidade para buscar imóveis (default: COTIA)')
+    parser.add_argument('--listar-cidades', '-l',
+                       action='store_true',
+                       help='Lista todas as cidades disponíveis')
+    
+    args = parser.parse_args()
+    
+    # Se solicitado, apenas listar cidades
+    if args.listar_cidades:
+        print("Buscando lista de cidades disponíveis...")
+        import requests
+        
+        response = requests.post(
+            'https://venda-imoveis.caixa.gov.br/sistema/carregaListaCidades.asp',
+            headers={
+                'Content-Type': 'application/x-www-form-urlencoded; charset=UTF-8',
+                'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36'
+            },
+            data={
+                'cmb_estado': 'SP',
+                'cmb_cidade': '9859',
+                'cmb_tp_venda': '',
+                'cmb_tp_imovel': 'Selecione',
+                'cmb_area_util': 'Selecione',
+                'cmb_faixa_vlr': 'Selecione',
+                'cmb_quartos': 'Selecione',
+                'cmb_vg_garagem': 'Selecione',
+                'strValorSimulador': '',
+                'strAceitaFGTS': '',
+                'strAceitaFinanciamento': ''
+            }
+        )
+        
+        response.encoding = 'utf-8'
+        print("\nCidades disponíveis em São Paulo:")
+        print("=" * 50)
+        
+        # Usar regex para encontrar todas as cidades
+        todas_cidades = re.findall(r"<option value='(\d+)'>([^<]+)<br>", response.text)
+        
+        # Ordenar por nome da cidade
+        todas_cidades.sort(key=lambda x: x[1])
+        
+        for codigo, nome_cidade in todas_cidades:
+            if codigo != '':  # Pular o "Selecione"
+                print(f"{nome_cidade.strip()} (Código: {codigo})")
+        sys.exit(0)
+    
+    # Configurar nome do arquivo de saída baseado na cidade
+    cidade_arquivo = args.cidade.lower().replace(' ', '_')
+    arquivo_saida = f'imoveis_{cidade_arquivo}.json'
+    
     settings = {
         'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
         'ROBOTSTXT_OBEY': False,
         'FEEDS': {
-            'imoveis_caixa.json': {
+            arquivo_saida: {
                 'format': 'json',
                 'overwrite': True,
             }
@@ -252,6 +391,9 @@ if __name__ == '__main__':
         'HTTPERROR_ALLOWED_CODES': [500],  # Permite capturar erro 500 para debug
     }
 
+    print(f"Iniciando busca de imóveis para: {args.cidade.upper()}")
+    print(f"Arquivo de saída: {arquivo_saida}")
+    
     process = CrawlerProcess(settings)
-    process.crawl(ImoveisCaixaSpider)
+    process.crawl(ImoveisCaixaSpider, cidade_nome=args.cidade.upper())
     process.start()
