@@ -12,7 +12,10 @@ class ImovelItem(scrapy.Item):
     titulo = scrapy.Field()
     valor_minimo = scrapy.Field()
     valor_avaliacao = scrapy.Field()
-    tipo_e_quartos = scrapy.Field()
+    tipo_imovel = scrapy.Field()  # Casa, Apartamento, Sala, etc.
+    area = scrapy.Field()  # Área em m²
+    quartos = scrapy.Field()  # Número de quartos
+    vagas = scrapy.Field()  # Vagas na garagem
     numero_imovel = scrapy.Field()
     endereco = scrapy.Field()
     link_edital = scrapy.Field()
@@ -32,6 +35,49 @@ class ImoveisCaixaSpider(scrapy.Spider):
         super(ImoveisCaixaSpider, self).__init__(*args, **kwargs)
         self.cidade_nome = cidade_nome or 'COTIA'  # Default para Cotia
         self.cidade_codigo = None
+
+    def parse_tipo_e_quartos(self, texto):
+        """
+        Analisa o texto tipo_e_quartos e separa as informações.
+        Exemplo: "Apartamento - 40,32 m2 - Venda Online" ou "Casa - 74,2 m2, 2 quarto(s), 2 vaga(s) na garagem - Leilão SFI"
+        """
+        resultado = {
+            'tipo_imovel': None,
+            'area': None,
+            'quartos': None,
+            'vagas': None
+        }
+        
+        if not texto:
+            return resultado
+            
+        # Separar por " - " primeiro
+        partes = texto.split(' - ')
+        
+        # Primeira parte sempre é o tipo do imóvel
+        if len(partes) > 0:
+            resultado['tipo_imovel'] = partes[0].strip()
+        
+        # Procurar por informações nas partes restantes
+        texto_completo = ' '.join(partes[1:]) if len(partes) > 1 else ''
+        
+        # Extrair área (padrão: número,número m2 ou número.número m2)
+        import re
+        area_match = re.search(r'(\d+[,.]?\d*)\s*m2', texto_completo)
+        if area_match:
+            resultado['area'] = area_match.group(1).replace(',', '.')
+        
+        # Extrair quartos
+        quartos_match = re.search(r'(\d+)\s*quarto\(s\)', texto_completo)
+        if quartos_match:
+            resultado['quartos'] = quartos_match.group(1)
+        
+        # Extrair vagas
+        vagas_match = re.search(r'(\d+)\s*vaga\(s\)', texto_completo)
+        if vagas_match:
+            resultado['vagas'] = vagas_match.group(1)
+            
+        return resultado
 
     # Headers para simular a requisição de um navegador
     headers = {
@@ -238,9 +284,26 @@ class ImoveisCaixaSpider(scrapy.Spider):
         for imovel in imoveis:
             item = ImovelItem()
 
-            tipo_venda = imovel.css('span.control-span-12_12 span::text').get()
-            if tipo_venda:
-                item['tipo_de_venda'] = tipo_venda.strip()
+            # Capturar tipo de venda (Leilão Único, Licitação Aberta, etc.)
+            tipo_venda_elem = imovel.css('div.control-span-12_12 span strong::text').get()
+            if not tipo_venda_elem:
+                # Tentar seletor alternativo
+                tipo_venda_elem = imovel.css('span.control-span-12_12 span strong::text').get()
+            if not tipo_venda_elem:
+                # Outro seletor alternativo
+                tipo_venda_elem = imovel.css('div[style*="padding-left:15px"] span strong::text').get()
+            
+            if tipo_venda_elem:
+                item['tipo_de_venda'] = tipo_venda_elem.strip()
+            else:
+                # Se não encontrar, tentar capturar qualquer strong dentro do bloco
+                strong_texts = imovel.css('strong::text').getall()
+                for text in strong_texts:
+                    text_clean = text.strip()
+                    # Verificar se parece com tipo de venda
+                    if any(palavra in text_clean.lower() for palavra in ['leilão', 'licitação', 'venda', 'compra']):
+                        item['tipo_de_venda'] = text_clean
+                        break
 
             titulo_valor_elem = imovel.css('div.control-item a strong font::text').get()
             if titulo_valor_elem and '|' in titulo_valor_elem:
@@ -266,8 +329,10 @@ class ImoveisCaixaSpider(scrapy.Spider):
                 item['valor_avaliacao'] = valor_avaliacao_elem.replace('Valor de avaliação:', '').strip()
 
             infos_gerais = imovel.css('li.form-row:nth-child(2) font::text').getall()
+            tipo_e_quartos_texto = None
+            
             if len(infos_gerais) >= 2:
-                item['tipo_e_quartos'] = infos_gerais[0].strip()
+                tipo_e_quartos_texto = infos_gerais[0].strip()
                 item['numero_imovel'] = infos_gerais[1].replace('Número do imóvel:', '').strip()
                 if len(infos_gerais) > 2:
                     item['endereco'] = infos_gerais[2].strip()
@@ -276,12 +341,29 @@ class ImoveisCaixaSpider(scrapy.Spider):
                 tipo_elem = imovel.css('font::text').getall()
                 for texto in tipo_elem:
                     if 'quarto' in texto.lower() or 'casa' in texto.lower() or 'apartamento' in texto.lower():
-                        item['tipo_e_quartos'] = texto.strip()
+                        tipo_e_quartos_texto = texto.strip()
                         break
                 
                 numero_elem = imovel.css('font:contains("Número do imóvel")::text').get()
                 if numero_elem:
                     item['numero_imovel'] = numero_elem.replace('Número do imóvel:', '').strip()
+
+            # Analisar e separar as informações do tipo_e_quartos
+            if tipo_e_quartos_texto:
+                info_separada = self.parse_tipo_e_quartos(tipo_e_quartos_texto)
+                item['tipo_imovel'] = info_separada['tipo_imovel']
+                item['area'] = info_separada['area']
+                item['quartos'] = info_separada['quartos']
+                item['vagas'] = info_separada['vagas']
+                
+                # Se ainda não encontrou tipo_de_venda, extrair do texto original
+                if 'tipo_de_venda' not in item:
+                    if 'Venda Direta Online' in tipo_e_quartos_texto:
+                        item['tipo_de_venda'] = 'Venda Direta Online'
+                    elif 'Venda Online' in tipo_e_quartos_texto:
+                        item['tipo_de_venda'] = 'Venda Online'
+                    elif 'Compra Direta' in tipo_e_quartos_texto:
+                        item['tipo_de_venda'] = 'Compra Direta'
 
             link_detalhes_onclick = imovel.css('a:contains("Detalhes do imóvel")::attr(onclick)').get()
 
@@ -380,6 +462,9 @@ if __name__ == '__main__':
             arquivo_saida: {
                 'format': 'json',
                 'overwrite': True,
+                'item_export_kwargs': {
+                    'ensure_ascii': False  # Permitir caracteres não-ASCII (acentos)
+                }
             }
         },
         'LOG_LEVEL': 'INFO',
