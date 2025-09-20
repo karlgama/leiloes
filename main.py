@@ -2,6 +2,7 @@ import scrapy
 import re
 import sys
 import argparse
+from datetime import datetime
 from scrapy.crawler import CrawlerProcess
 
 
@@ -367,9 +368,10 @@ if __name__ == '__main__':
                 print(f"{nome_cidade.strip()} (Código: {codigo})")
         sys.exit(0)
     
-    # Configurar nome do arquivo de saída baseado na cidade
+    # Configurar nome do arquivo de saída baseado na cidade e data
     cidade_arquivo = args.cidade.lower().replace(' ', '_')
-    arquivo_saida = f'imoveis_{cidade_arquivo}.json'
+    data_hoje = datetime.now().strftime('%d-%m-%Y')
+    arquivo_saida = f'imoveis_{cidade_arquivo}_{data_hoje}.json'
     
     settings = {
         'USER_AGENT': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36',
