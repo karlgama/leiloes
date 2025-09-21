@@ -1,0 +1,355 @@
+{
+  "resumo": {
+    "total_imoveis": 86,
+    "arquivos_analisados": 10,
+    "imoveis_com_info": 10
+  },
+  "informacoes_relevantes": {
+    "desocupacao_administrativa": [
+      {
+        "numero_imovel": "1444400610127",
+        "endereco": "RUA CAPANE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444400610127",
+        "endereco": "RUA CAPANE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444400610127",
+        "endereco": "RUA CAPANE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444400610127",
+        "endereco": "RUA CAPANE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444404335252",
+        "endereco": "RUA JAMBO",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444404335252",
+        "endereco": "RUA JAMBO",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444404791231",
+        "endereco": "ESTRADA MORRO GRANDE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444404791231",
+        "endereco": "ESTRADA MORRO GRANDE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444404791231",
+        "endereco": "ESTRADA MORRO GRANDE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444404791231",
+        "endereco": "ESTRADA MORRO GRANDE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444405493170",
+        "endereco": "RUA MANDAGUACU",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444405493170",
+        "endereco": "RUA MANDAGUACU",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444406527930",
+        "endereco": "ESTRADA MUNICIPAL DO MORRO GRANDE RUA 15",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444406527930",
+        "endereco": "ESTRADA MUNICIPAL DO MORRO GRANDE RUA 15",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444406527930",
+        "endereco": "ESTRADA MUNICIPAL DO MORRO GRANDE RUA 15",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444406527930",
+        "endereco": "ESTRADA MUNICIPAL DO MORRO GRANDE RUA 15",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444407322860",
+        "endereco": "AVENIDA DAS CRUZADAS",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444407322860",
+        "endereco": "AVENIDA DAS CRUZADAS",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444407322860",
+        "endereco": "AVENIDA DAS CRUZADAS",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444407322860",
+        "endereco": "AVENIDA DAS CRUZADAS",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      }
+    ],
+    "transferencia_propriedade": [
+      {
+        "numero_imovel": "1444400610127",
+        "endereco": "RUA CAPANE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444400610127",
+        "endereco": "RUA CAPANE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444400610127",
+        "endereco": "RUA CAPANE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444400610127",
+        "endereco": "RUA CAPANE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444404335252",
+        "endereco": "RUA JAMBO",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444404335252",
+        "endereco": "RUA JAMBO",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444404791231",
+        "endereco": "ESTRADA MORRO GRANDE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444404791231",
+        "endereco": "ESTRADA MORRO GRANDE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444404791231",
+        "endereco": "ESTRADA MORRO GRANDE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444404791231",
+        "endereco": "ESTRADA MORRO GRANDE",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444405493170",
+        "endereco": "RUA MANDAGUACU",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444405493170",
+        "endereco": "RUA MANDAGUACU",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444406527930",
+        "endereco": "ESTRADA MUNICIPAL DO MORRO GRANDE RUA 15",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444406527930",
+        "endereco": "ESTRADA MUNICIPAL DO MORRO GRANDE RUA 15",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444406527930",
+        "endereco": "ESTRADA MUNICIPAL DO MORRO GRANDE RUA 15",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444406527930",
+        "endereco": "ESTRADA MUNICIPAL DO MORRO GRANDE RUA 15",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444407322860",
+        "endereco": "AVENIDA DAS CRUZADAS",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444407322860",
+        "endereco": "AVENIDA DAS CRUZADAS",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444407322860",
+        "endereco": "AVENIDA DAS CRUZADAS",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      },
+      {
+        "numero_imovel": "1444407322860",
+        "endereco": "AVENIDA DAS CRUZADAS",
+        "contexto": "em qualquer modalidade de venda, o credenciado lhe auxiliará em todas as etapas da contratação como a apresentação de proposta, obtenção de financiame"
+      }
+    ],
+    "vistoria_necessaria": [],
+    "acesso_imovel": [],
+    "situacao_posse": []
+  },
+  "imoveis_com_informacao": [
+    {
+      "numero_imovel": "1444400610127",
+      "endereco": "RUA CAPANE",
+      "valor_minimo": "R$ 260.000,00",
+      "tipo_imovel": "Casa",
+      "termos_encontrados": [
+        "ocupação",
+        "desocupação",
+        "habitação",
+        "uso",
+        "acesso"
+      ]
+    },
+    {
+      "numero_imovel": "1444400610127",
+      "endereco": "RUA CAPANE",
+      "valor_minimo": "R$ 260.000,00",
+      "tipo_imovel": "Casa",
+      "termos_encontrados": [
+        "ocupação",
+        "desocupação",
+        "habitação",
+        "uso",
+        "acesso"
+      ]
+    },
+    {
+      "numero_imovel": "1444404335252",
+      "endereco": "RUA JAMBO",
+      "valor_minimo": "R$ 3.131.000,00",
+      "tipo_imovel": "Casa",
+      "termos_encontrados": [
+        "ocupação",
+        "desocupação",
+        "habitação",
+        "uso",
+        "acesso"
+      ]
+    },
+    {
+      "numero_imovel": "1444404791231",
+      "endereco": "ESTRADA MORRO GRANDE",
+      "valor_minimo": "R$ 197.740,00",
+      "tipo_imovel": "Apartamento",
+      "termos_encontrados": [
+        "ocupação",
+        "desocupação",
+        "habitação",
+        "uso",
+        "acesso"
+      ]
+    },
+    {
+      "numero_imovel": "1444404791231",
+      "endereco": "ESTRADA MORRO GRANDE",
+      "valor_minimo": "R$ 197.740,00",
+      "tipo_imovel": "Apartamento",
+      "termos_encontrados": [
+        "ocupação",
+        "desocupação",
+        "habitação",
+        "uso",
+        "acesso"
+      ]
+    },
+    {
+      "numero_imovel": "1444405493170",
+      "endereco": "RUA MANDAGUACU",
+      "valor_minimo": "R$ 754.633,00",
+      "tipo_imovel": "Casa",
+      "termos_encontrados": [
+        "ocupação",
+        "desocupação",
+        "habitação",
+        "uso",
+        "acesso"
+      ]
+    },
+    {
+      "numero_imovel": "1444406527930",
+      "endereco": "ESTRADA MUNICIPAL DO MORRO GRANDE RUA 15",
+      "valor_minimo": "R$ 200.000,00",
+      "tipo_imovel": "Apartamento",
+      "termos_encontrados": [
+        "ocupação",
+        "desocupação",
+        "habitação",
+        "uso",
+        "acesso"
+      ]
+    },
+    {
+      "numero_imovel": "1444406527930",
+      "endereco": "ESTRADA MUNICIPAL DO MORRO GRANDE RUA 15",
+      "valor_minimo": "R$ 200.000,00",
+      "tipo_imovel": "Apartamento",
+      "termos_encontrados": [
+        "ocupação",
+        "desocupação",
+        "habitação",
+        "uso",
+        "acesso"
+      ]
+    },
+    {
+      "numero_imovel": "1444407322860",
+      "endereco": "AVENIDA DAS CRUZADAS",
+      "valor_minimo": "R$ 220.000,00",
+      "tipo_imovel": "Casa",
+      "termos_encontrados": [
+        "ocupação",
+        "desocupação",
+        "habitação",
+        "uso",
+        "acesso"
+      ]
+    },
+    {
+      "numero_imovel": "1444407322860",
+      "endereco": "AVENIDA DAS CRUZADAS",
+      "valor_minimo": "R$ 220.000,00",
+      "tipo_imovel": "Casa",
+      "termos_encontrados": [
+        "ocupação",
+        "desocupação",
+        "habitação",
+        "uso",
+        "acesso"
+      ]
+    }
+  ],
+  "conclusoes": {
+    "possui_info_ocupacao_especifica": false,
+    "possui_info_ocupacao_generica": true,
+    "arquivos_sao_editais": false,
+    "arquivos_sao_paginas_genericas": true,
+    "necessita_investigacao_adicional": true
+  }
+}

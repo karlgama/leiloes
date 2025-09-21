@@ -20,6 +20,8 @@ class ImovelItem(scrapy.Item):
     endereco = scrapy.Field()
     link_edital = scrapy.Field()
     link_detalhes = scrapy.Field()
+    edital_info = scrapy.Field()  # Informações sobre edital baixado
+    arquivos_baixados = scrapy.Field()  # Lista de arquivos baixados
 
 
 # O Spider principal
@@ -79,6 +81,121 @@ class ImoveisCaixaSpider(scrapy.Spider):
             
         return resultado
 
+    def buscar_edital_com_selenium(self, numero_imovel):
+        """
+        Usa Selenium para buscar editais quando o método tradicional falha
+        """
+        try:
+            from selenium import webdriver
+            from selenium.webdriver.common.by import By
+            from selenium.webdriver.chrome.options import Options
+            from selenium.webdriver.support.ui import WebDriverWait
+            from selenium.webdriver.support import expected_conditions as EC
+            import time
+            
+            self.logger.info(f"🤖 Iniciando busca com Selenium para {numero_imovel}")
+            
+            # Configurar Chrome
+            chrome_options = Options()
+            chrome_options.add_argument('--headless')  # Executar sem interface gráfica
+            chrome_options.add_argument('--disable-blink-features=AutomationControlled')
+            chrome_options.add_experimental_option("excludeSwitches", ["enable-automation"])
+            chrome_options.add_argument('--user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36')
+            
+            # Configurar download
+            prefs = {
+                "download.default_directory": os.path.join(os.getcwd(), "editais"),
+                "download.prompt_for_download": False,
+            }
+            chrome_options.add_experimental_option("prefs", prefs)
+            
+            driver = webdriver.Chrome(options=chrome_options)
+            
+            try:
+                # Acessar site da Caixa
+                driver.get("https://venda-imoveis.caixa.gov.br/sistema/index.asp")
+                time.sleep(3)
+                
+                # Procurar pelo número do imóvel
+                page_source = driver.page_source
+                
+                if numero_imovel in page_source:
+                    self.logger.info(f"✅ Imóvel {numero_imovel} encontrado!")
+                    
+                    # Procurar links de edital
+                    editais = driver.find_elements(By.XPATH, "//a[contains(@href, 'edital') or contains(@href, '.pdf')]")
+                    
+                    arquivos_baixados = []
+                    for edital in editais[:2]:  # Máximo 2 tentativas
+                        try:
+                            driver.execute_script("arguments[0].click();", edital)
+                            time.sleep(5)
+                            
+                            # Verificar se baixou
+                            pasta_editais = os.path.join(os.getcwd(), "editais")
+                            if os.path.exists(pasta_editais):
+                                arquivos = [f for f in os.listdir(pasta_editais) if f.endswith('.pdf')]
+                                if arquivos:
+                                    novo_arquivo = arquivos[-1]
+                                    self.logger.info(f"✅ PDF baixado via Selenium: {novo_arquivo}")
+                                    arquivos_baixados.append(novo_arquivo)
+                                    break
+                        except:
+                            continue
+                    
+                    return arquivos_baixados
+                else:
+                    self.logger.warning(f"❌ Imóvel {numero_imovel} não encontrado via Selenium")
+                    return []
+                    
+            finally:
+                driver.quit()
+                
+        except ImportError:
+            self.logger.error("❌ Selenium não instalado. Use: pip install selenium")
+            return []
+        except Exception as e:
+            self.logger.error(f"❌ Erro no Selenium: {e}")
+            return []
+
+    def baixar_pdf(self, url_pdf, nome_arquivo):
+        """
+        Baixa um arquivo PDF e salva no diretório atual - versão melhorada
+        """
+        import requests
+        import os
+        from datetime import datetime
+        
+        try:
+            # Fazer request para baixar o PDF
+            response = requests.get(url_pdf, stream=True, timeout=30)
+            response.raise_for_status()
+            
+            # Verificar se realmente é um PDF válido
+            if len(response.content) < 1000:
+                self.logger.warning(f"Arquivo muito pequeno ({len(response.content)} bytes) em {url_pdf}")
+                return None
+                
+            # Verificar cabeçalho PDF
+            if not response.content.startswith(b'%PDF'):
+                self.logger.warning(f"Arquivo não é um PDF válido em {url_pdf}")
+                return None
+            
+            # Criar diretório se não existir
+            os.makedirs('editais', exist_ok=True)
+            
+            # Salvar o arquivo
+            caminho_arquivo = os.path.join('editais', nome_arquivo)
+            with open(caminho_arquivo, 'wb') as f:
+                f.write(response.content)
+            
+            self.logger.info(f"✓ PDF válido baixado: {caminho_arquivo} ({len(response.content)} bytes)")
+            return caminho_arquivo
+            
+        except Exception as e:
+            self.logger.error(f"Erro ao baixar PDF {url_pdf}: {e}")
+            return None
+
     # Headers para simular a requisição de um navegador
     headers = {
         'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/avif,image/webp,image/apng,*/*;q=0.8',
@@ -94,6 +211,43 @@ class ImoveisCaixaSpider(scrapy.Spider):
         'Sec-Fetch-Mode': 'cors',
         'Sec-Fetch-Site': 'same-origin'
     }
+
+    def handle_detalhes_error(self, failure):
+        """Trata erros ao acessar detalhes do imóvel e tenta URLs alternativas"""
+        meta = failure.request.meta
+        item = meta['item']
+        codigo = meta['codigo']
+        urls_restantes = meta.get('urls_restantes', [])
+        url_atual = meta['url_atual']
+        
+        self.logger.warning(f"Erro ao acessar {url_atual} para código {codigo}: {failure.value}")
+        
+        if urls_restantes:
+            # Tentar próxima URL
+            proxima_url = urls_restantes[0]
+            urls_restantes = urls_restantes[1:]
+            
+            self.logger.info(f"Tentando URL alternativa: {proxima_url}")
+            
+            return scrapy.Request(
+                url=proxima_url,
+                headers=self.headers,
+                callback=self.parse_detalhes,
+                meta={
+                    'item': item,
+                    'codigo': codigo,
+                    'urls_restantes': urls_restantes,
+                    'url_atual': proxima_url
+                },
+                dont_filter=True,
+                errback=self.handle_detalhes_error
+            )
+        else:
+            # Todas as URLs falharam, salvar item sem detalhes
+            self.logger.error(f"Todas as URLs falharam para código {codigo}")
+            item['edital_info'] = "Erro: Não foi possível acessar detalhes"
+            item['arquivos_baixados'] = []
+            return item
 
     async def start(self):
         # Primeiro vamos buscar o código da cidade
@@ -366,33 +520,239 @@ class ImoveisCaixaSpider(scrapy.Spider):
                         item['tipo_de_venda'] = 'Compra Direta'
 
             link_detalhes_onclick = imovel.css('a:contains("Detalhes do imóvel")::attr(onclick)').get()
+            self.logger.info(f"Link detalhes onclick encontrado: {link_detalhes_onclick}")
 
             if link_detalhes_onclick:
                 match = re.search(r'detalhe_imovel\((\d+)\)', link_detalhes_onclick)
                 if match:
                     codigo = match.group(1)
-                    detalhes_url = f'https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnOrigem=busca&hdnNumImovel={codigo}'
-                    item['link_detalhes'] = detalhes_url
+                    
+                    # Lista de URLs possíveis para tentar acessar os detalhes
+                    urls_possiveis = [
+                        f'https://venda-imoveis.caixa.gov.br/sistema/detalhesImovel.asp?hdnNuImovel={codigo}',
+                        f'https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnOrigem=busca&hdnNumImovel={codigo}',
+                        f'https://venda-imoveis.caixa.gov.br/sistema/detalhes.asp?codigo={codigo}',
+                        f'https://venda-imoveis.caixa.gov.br/sistema/imovel.asp?id={codigo}'
+                    ]
+                    
+                    item['link_detalhes'] = urls_possiveis[0]  # Usar a primeira como referência
+                    self.logger.info(f"Fazendo requisição para detalhes com código: {codigo}")
 
+                    # Headers específicos para evitar erro CO-003
+                    detalhes_headers = self.headers.copy()
+                    detalhes_headers.update({
+                        'Referer': response.url,
+                        'Accept': 'text/html,application/xhtml+xml,application/xml;q=0.9,image/webp,*/*;q=0.8',
+                        'Accept-Language': 'pt-BR,pt;q=0.9,en;q=0.8',
+                        'Cache-Control': 'no-cache',
+                        'Pragma': 'no-cache'
+                    })
+
+                    # Tentar a primeira URL
                     yield scrapy.Request(
-                        url=detalhes_url,
-                        headers=self.headers,
+                        url=urls_possiveis[0],
+                        headers=detalhes_headers,
                         callback=self.parse_detalhes,
-                        meta={'item': item}
+                        meta={
+                            'item': item,
+                            'codigo': codigo,
+                            'urls_restantes': urls_possiveis[1:],
+                            'url_atual': urls_possiveis[0]
+                        },
+                        dont_filter=True,
+                        errback=self.handle_detalhes_error
                     )
+                else:
+                    # Se não conseguiu extrair o código, salvar item sem detalhes
+                    self.logger.warning(f"Não foi possível extrair código do onclick: {link_detalhes_onclick}")
+                    item['edital_info'] = None
+                    item['arquivos_baixados'] = []
+                    yield item
             else:
+                # Se não tem link de detalhes, salvar item sem detalhes
+                self.logger.warning("Não foi encontrado link de detalhes")
+                item['edital_info'] = None
+                item['arquivos_baixados'] = []
                 yield item
 
     def parse_detalhes(self, response):
         item = response.meta['item']
+        self.logger.info(f"Processando detalhes para: {response.url} - Status: {response.status}")
+        
+        # Verificar se houve erro CO-003 ou similar
+        if "Ocorreu um erro durante o processamento" in response.text or "CO-003" in response.text:
+            self.logger.error(f"Erro CO-003 detectado para item {item.get('numero_imovel', 'desconhecido')}")
+            
+            # Se CO-003, usar método de fallback para leilões
+            numero_imovel = item.get('numero_imovel', '')
+            tipo_venda = item.get('tipo_de_venda', '')
+            
+            if 'Leilão' in tipo_venda and numero_imovel:
+                # Tentar Selenium como último recurso
+                self.logger.info(f"🤖 Tentando Selenium para leilão {numero_imovel}")
+                arquivos_selenium = self.buscar_edital_com_selenium(numero_imovel)
+                
+                if arquivos_selenium:
+                    item['edital_info'] = f"✅ Edital baixado via Selenium: {', '.join(arquivos_selenium)}"
+                    item['arquivos_baixados'] = arquivos_selenium
+                else:
+                    item['edital_info'] = f"Leilão identificado - Edital pode estar em: https://www.caixa.gov.br/leiloes (buscar por {numero_imovel})"
+                    item['arquivos_baixados'] = []
+            else:
+                item['edital_info'] = "CO-003 - Sem editais disponíveis"
+                item['arquivos_baixados'] = []
+            
+            yield item
+            return
+        
+        # Se chegou aqui, a página carregou corretamente - procurar por links de edital
+        self.logger.info(f"Página de detalhes carregada com sucesso para {item.get('numero_imovel', 'desconhecido')}")
+        
+        # Procurar por links de edital na página
+        editais_encontrados = []
+        
+        # Padrões de busca para links de edital
+        padroes_edital = [
+            'a[href*="edital"]',  # Links que contenham "edital" na URL
+            'a[href*=".pdf"]',    # Links para arquivos PDF
+            'a:contains("Edital")',  # Links com texto "Edital"
+            'a:contains("PDF")',     # Links com texto "PDF"
+            'a:contains("Baixar")',  # Links com texto "Baixar"
+            'a:contains("Download")', # Links com texto "Download"
+            'a[href*="download"]',   # Links que contenham "download"
+            'a[href*="anexo"]',      # Links que contenham "anexo"
+        ]
+        
+        for padrao in padroes_edital:
+            links = response.css(padrao)
+            for link in links:
+                href = link.css('::attr(href)').get()
+                texto = link.css('::text').get()
+                if href:
+                    # Garantir que é URL completa
+                    if href.startswith('/'):
+                        href = f"https://venda-imoveis.caixa.gov.br{href}"
+                    elif not href.startswith('http'):
+                        href = f"https://venda-imoveis.caixa.gov.br/sistema/{href}"
+                    
+                    editais_encontrados.append({
+                        'url': href,
+                        'texto': texto.strip() if texto else 'Sem texto',
+                        'padrao': padrao
+                    })
+                    self.logger.info(f"Link de edital encontrado: {href} (texto: '{texto}', padrão: {padrao})")
+        
+        # Se encontrou links de edital, tentar baixar
+        if editais_encontrados:
+            numero_imovel = item.get('numero_imovel', 'sem_numero')
+            arquivos_baixados = []
+            
+            for i, edital in enumerate(editais_encontrados):
+                nome_arquivo = f"edital_{numero_imovel}_{i+1}.pdf"
+                self.logger.info(f"Tentando baixar edital: {edital['url']}")
+                arquivo_baixado = self.baixar_pdf(edital['url'], nome_arquivo)
+                if arquivo_baixado:
+                    arquivos_baixados.append(arquivo_baixado)
+            
+            if arquivos_baixados:
+                item['edital_info'] = f"✓ {len(arquivos_baixados)} edital(is) baixado(s): {', '.join(arquivos_baixados)}"
+                item['arquivos_baixados'] = arquivos_baixados
+            else:
+                item['edital_info'] = f"Links de edital encontrados ({len(editais_encontrados)}) mas downloads falharam"
+                item['arquivos_baixados'] = []
+        else:
+            # Não encontrou links de edital na página
+            tipo_venda = item.get('tipo_de_venda', '')
+            if 'Leilão' in tipo_venda:
+                item['edital_info'] = "Leilão - Nenhum link de edital encontrado na página de detalhes"
+            else:
+                item['edital_info'] = "Sem links de edital disponíveis"
+            item['arquivos_baixados'] = []
+        
+        yield item
+        if response.status != 200:
+            self.logger.error(f"Status HTTP não é 200: {response.status}")
+            item['edital_info'] = f"Erro HTTP: {response.status}"
+            item['arquivos_baixados'] = []
+            yield item
+            return
+        
+        # Inicializar listas para informações de editais
+        item['edital_info'] = None
+        item['arquivos_baixados'] = []
 
+        # Log do conteúdo da página para debug (primeiros 500 caracteres)
+        self.logger.debug(f"Conteúdo da página (início): {response.text[:500]}")
+
+        # Buscar link de edital com múltiplos seletores
         edital_link_onclick = response.css('a:contains("Baixar edital e anexos")::attr(onclick)').get()
+        
+        if not edital_link_onclick:
+            # Tentar outros textos possíveis
+            edital_link_onclick = response.css('a:contains("Baixar edital")::attr(onclick)').get()
+        
+        if not edital_link_onclick:
+            # Tentar outros textos em português
+            edital_link_onclick = response.css('a:contains("edital")::attr(onclick), a:contains("Edital")::attr(onclick)').get()
+        
+        if not edital_link_onclick:
+            # Tentar por href direto para PDFs
+            edital_link_href = response.css('a[href*=".pdf"]::attr(href)').get()
+            if edital_link_href:
+                self.logger.info(f"Link edital via href encontrado: {edital_link_href}")
+                # Converter href para onclick se necessário
+                edital_link_onclick = f"window.open('{edital_link_href}')"
+        
+        if not edital_link_onclick:
+            # Procurar por qualquer link que contenha "leilao", "leilão", "anexo"
+            edital_link_onclick = response.css('a:contains("leilao")::attr(onclick), a:contains("leilão")::attr(onclick), a:contains("anexo")::attr(onclick), a:contains("Anexo")::attr(onclick)').get()
+        
+        # Log detalhado de busca por editais
+        all_links_text = response.css('a::text').getall()
+        self.logger.info(f"Todos os links encontrados na página: {[link.strip() for link in all_links_text if link.strip()]}")
+        
+        self.logger.info(f"Link edital onclick encontrado: {edital_link_onclick}")
 
         if edital_link_onclick:
             match = re.search(r"ExibeDoc\('(.+?)'\)", edital_link_onclick)
             if match:
                 caminho_pdf = match.group(1)
-                item['link_edital'] = f'https://venda-imoveis.caixa.gov.br{caminho_pdf}'
+                url_completa_pdf = f'https://venda-imoveis.caixa.gov.br{caminho_pdf}'
+                item['link_edital'] = url_completa_pdf
+                self.logger.info(f"URL do PDF encontrada: {url_completa_pdf}")
+                
+                # Extrair informações sobre a data de publicação do edital
+                data_publicacao = response.css('span:contains("Edital publicado em:")').get()
+                if data_publicacao:
+                    # Extrair apenas o texto da data
+                    import re
+                    match_data = re.search(r'(\d{2}/\d{2}/\d{4} \d{2}:\d{2}:\d{2})', data_publicacao)
+                    if match_data:
+                        item['edital_info'] = {
+                            'data_publicacao': match_data.group(1),
+                            'url': url_completa_pdf
+                        }
+                        self.logger.info(f"Data de publicação encontrada: {match_data.group(1)}")
+                
+                # Gerar nome do arquivo baseado na cidade e número do imóvel
+                numero_imovel_limpo = item.get('numero_imovel', 'sem_numero').replace('-', '_').replace(' ', '_')
+                cidade_limpa = self.cidade_nome.lower().replace(' ', '_')
+                nome_arquivo = f"{cidade_limpa}_{numero_imovel_limpo}_edital.pdf"
+                
+                # Baixar o PDF
+                self.logger.info(f"Baixando edital: {url_completa_pdf}")
+                caminho_baixado = self.baixar_pdf(url_completa_pdf, nome_arquivo)
+                
+                if caminho_baixado:
+                    item['arquivos_baixados'].append({
+                        'tipo': 'edital',
+                        'arquivo_local': caminho_baixado,
+                        'url_original': url_completa_pdf,
+                        'nome_arquivo': nome_arquivo
+                    })
+                    self.logger.info(f"Edital salvo como: {caminho_baixado}")
+        else:
+            self.logger.info("Nenhum link de edital encontrado nesta página")
 
         yield item
 

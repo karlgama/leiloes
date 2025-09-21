@@ -1,0 +1,9 @@
+# Dependências para Selenium (atualizado)
+selenium==4.27.1
+webdriver-manager==4.0.2
+beautifulsoup4==4.12.3
+lxml==5.0.0
+
+# Dependências existentes
+scrapy==2.13.3
+requests==2.31.0

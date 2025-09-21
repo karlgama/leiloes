@@ -1,0 +1,2512 @@
+[
+  {
+    "numero_imovel": "1444414705362",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444414705362",
+    "titulo": "",
+    "endereco": "ESTRADA DO TABOLEIRO VERDE",
+    "valor_minimo": "R$ 232.000,00",
+    "valor_avaliacao": "R$ 146.026,21",
+    "tipo_imovel": "Apartamento",
+    "area": "47,32",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444414705362_20250921_103741_0_1444414705362.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444414705362.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444414705362.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 950010,
+        "timestamp": "20250921_103741"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555530443115",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555530443115",
+    "titulo": "",
+    "endereco": "R DOUTORA APARECIDA FERNANDES DE JESUS",
+    "valor_minimo": "R$ 190.081,42",
+    "valor_avaliacao": "R$ 114.887,78",
+    "tipo_imovel": "Apartamento",
+    "area": "126,12",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555530443115_20250921_103748_0_8555530443115.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555530443115.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555530443115.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1007570,
+        "timestamp": "20250921_103748"
+      },
+      {
+        "arquivo": "edital_8555530443115_20250921_103749_1_EA00430325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00430325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00430325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 784442,
+        "timestamp": "20250921_103749"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555536426476",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555536426476",
+    "titulo": "",
+    "endereco": "R DOUTORA APARECIDA FERNANDES DE JESUS",
+    "valor_minimo": "R$ 210.000,00",
+    "valor_avaliacao": "R$ 126.926,84",
+    "tipo_imovel": "Apartamento",
+    "area": "45,11",
+    "quartos": "",
+    "vagas": "1",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555536426476_20250921_103756_0_8555536426476.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555536426476.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555536426476.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1044553,
+        "timestamp": "20250921_103756"
+      },
+      {
+        "arquivo": "edital_8555536426476_20250921_103756_1_EA00430325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00430325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00430325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 784442,
+        "timestamp": "20250921_103756"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555502317305",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555502317305",
+    "titulo": "",
+    "endereco": "",
+    "valor_minimo": "R$ 184.628,00",
+    "valor_avaliacao": "R$ 111.591,66",
+    "tipo_imovel": "Apartamento",
+    "area": "88,12",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555502317305_20250921_103803_0_EA00400325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00400325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00400325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 803873,
+        "timestamp": "20250921_103803"
+      },
+      {
+        "arquivo": "edital_8555502317305_20250921_103804_1_8555502317305.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555502317305.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555502317305.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1053413,
+        "timestamp": "20250921_103804"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "1444420673183",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444420673183",
+    "titulo": "",
+    "endereco": "RUA AMAPA",
+    "valor_minimo": "R$ 301.872,93",
+    "valor_avaliacao": "R$ 192.387,94",
+    "tipo_imovel": "Apartamento",
+    "area": "156,08",
+    "quartos": "3",
+    "vagas": "1",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444420673183_20250921_103811_0_EA00400325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00400325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00400325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 803873,
+        "timestamp": "20250921_103811"
+      },
+      {
+        "arquivo": "edital_1444420673183_20250921_103811_1_1444420673183.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444420673183.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444420673183.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 2534345,
+        "timestamp": "20250921_103811"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8444430699957",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444430699957",
+    "titulo": "",
+    "endereco": "RUA NELSON RAINERI",
+    "valor_minimo": "R$ 221.000,00",
+    "valor_avaliacao": "R$ 133.575,38",
+    "tipo_imovel": "Apartamento",
+    "area": "84,78",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444430699957_20250921_103819_0_8444430699957.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444430699957.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444430699957.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1754747,
+        "timestamp": "20250921_103819"
+      },
+      {
+        "arquivo": "edital_8444430699957_20250921_103820_1_EA00370325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00370325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00370325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 817041,
+        "timestamp": "20250921_103820"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787707620558",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787707620558",
+    "titulo": "",
+    "endereco": "RUA NELSON RAINERI",
+    "valor_minimo": "R$ 196.000,00",
+    "valor_avaliacao": "R$ 118.465,05",
+    "tipo_imovel": "Apartamento",
+    "area": "84,78",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787707620558_20250921_103826_0_EA00420325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00420325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00420325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 806528,
+        "timestamp": "20250921_103826"
+      },
+      {
+        "arquivo": "edital_8787707620558_20250921_103827_1_8787707620558.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787707620558.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787707620558.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1570025,
+        "timestamp": "20250921_103827"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787706422833",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787706422833",
+    "titulo": "",
+    "endereco": "RUA VEREADOR NELSON JOAQUIM DA SILVA - JABA",
+    "valor_minimo": "R$ 204.000,00",
+    "valor_avaliacao": "R$ 204.000,00",
+    "tipo_imovel": "Apartamento",
+    "area": "55,54",
+    "quartos": "",
+    "vagas": "",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787706422833_20250921_103834_0_8787706422833.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787706422833.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787706422833.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1199414,
+        "timestamp": "20250921_103834"
+      },
+      {
+        "arquivo": "edital_8787706422833_20250921_103835_1_EL00570225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00570225CPARE.PDF",
+        "caminho_edital": "/editais/EL00570225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1142057,
+        "timestamp": "20250921_103835"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555533470849",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555533470849",
+    "titulo": "",
+    "endereco": "ESTRADA DA SERVIDAO",
+    "valor_minimo": "R$ 188.000,00",
+    "valor_avaliacao": "R$ 188.000,00",
+    "tipo_imovel": "Casa",
+    "area": "143,59",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555533470849_20250921_103842_0_EL00510225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00510225CPARE.PDF",
+        "caminho_edital": "/editais/EL00510225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1170208,
+        "timestamp": "20250921_103842"
+      },
+      {
+        "arquivo": "edital_8555533470849_20250921_103842_1_8555533470849.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555533470849.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555533470849.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1000967,
+        "timestamp": "20250921_103842"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555539948708",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555539948708",
+    "titulo": "",
+    "endereco": "RUA JOSE TEIXEIRA DE OLIVEIRA",
+    "valor_minimo": "R$ 210.000,00",
+    "valor_avaliacao": "R$ 126.926,84",
+    "tipo_imovel": "Casa",
+    "area": "134,89",
+    "quartos": "2",
+    "vagas": "2",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555539948708_20250921_103849_0_8555539948708.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555539948708.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555539948708.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1184997,
+        "timestamp": "20250921_103849"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "1444404335252",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444404335252",
+    "titulo": "",
+    "endereco": "RUA JAMBO",
+    "valor_minimo": "R$ 3.131.000,00",
+    "valor_avaliacao": "R$ 822.663,78",
+    "tipo_imovel": "Casa",
+    "area": "892,64",
+    "quartos": "6",
+    "vagas": "12",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444404335252_20250921_103856_0_1444404335252.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444404335252.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444404335252.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 492757,
+        "timestamp": "20250921_103856"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "1787701865836",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1787701865836",
+    "titulo": "",
+    "endereco": "RUA ITAJOBI",
+    "valor_minimo": "R$ 245.000,00",
+    "valor_avaliacao": "R$ 156.142,00",
+    "tipo_imovel": "Apartamento",
+    "area": "95,59",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1787701865836_20250921_103903_0_1787701865836.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1787701865836.pdf",
+        "caminho_edital": "/editais/matricula/SP/1787701865836.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1253191,
+        "timestamp": "20250921_103903"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8444420419056",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444420419056",
+    "titulo": "",
+    "endereco": "RUA RUI BARBOSA",
+    "valor_minimo": "R$ 277.000,00",
+    "valor_avaliacao": "R$ 277.000,00",
+    "tipo_imovel": "Casa",
+    "area": "53,50",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444420419056_20250921_103910_0_8444420419056.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444420419056.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444420419056.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1485171,
+        "timestamp": "20250921_103910"
+      },
+      {
+        "arquivo": "edital_8444420419056_20250921_103911_1_EL00490225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00490225CPARE.PDF",
+        "caminho_edital": "/editais/EL00490225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1088380,
+        "timestamp": "20250921_103911"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "1444404791231",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444404791231",
+    "titulo": "",
+    "endereco": "ESTRADA MORRO GRANDE",
+    "valor_minimo": "R$ 197.740,00",
+    "valor_avaliacao": "R$ 202.392,00",
+    "tipo_imovel": "Apartamento",
+    "area": "86,37",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444404791231_20250921_103918_0_EL00520225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00520225CPARE.PDF",
+        "caminho_edital": "/editais/EL00520225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1116941,
+        "timestamp": "20250921_103918"
+      },
+      {
+        "arquivo": "edital_1444404791231_20250921_103918_1_1444404791231.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444404791231.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444404791231.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 303982,
+        "timestamp": "20250921_103918"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8100300826443",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8100300826443",
+    "titulo": "",
+    "endereco": "ESTRADA MORRO GRANDE",
+    "valor_minimo": "R$ 288.000,00",
+    "valor_avaliacao": "R$ 183.546,52",
+    "tipo_imovel": "Casa",
+    "area": "67,49",
+    "quartos": "3",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8100300826443_20250921_103925_0_8100300826443.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8100300826443.pdf",
+        "caminho_edital": "/editais/matricula/SP/8100300826443.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 970285,
+        "timestamp": "20250921_103925"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555511584094",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555511584094",
+    "titulo": "",
+    "endereco": "ESTRADA MORRO GRANDE",
+    "valor_minimo": "R$ 188.000,00",
+    "valor_avaliacao": "R$ 113.629,74",
+    "tipo_imovel": "Apartamento",
+    "area": "44,33",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555511584094_20250921_103931_0_8555511584094.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555511584094.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555511584094.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 832063,
+        "timestamp": "20250921_103931"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8787702888650",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787702888650",
+    "titulo": "",
+    "endereco": "ESTRADA MORRO GRANDE",
+    "valor_minimo": "R$ 210.000,00",
+    "valor_avaliacao": "R$ 210.000,00",
+    "tipo_imovel": "Apartamento",
+    "area": "58,08",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787702888650_20250921_103939_0_8787702888650.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787702888650.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787702888650.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1221038,
+        "timestamp": "20250921_103939"
+      },
+      {
+        "arquivo": "edital_8787702888650_20250921_103939_1_EL00570225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00570225CPARE.PDF",
+        "caminho_edital": "/editais/EL00570225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1142057,
+        "timestamp": "20250921_103939"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787704660176",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787704660176",
+    "titulo": "",
+    "endereco": "ESTRADA MORRO GRANDE",
+    "valor_minimo": "R$ 225.000,00",
+    "valor_avaliacao": "R$ 135.993,04",
+    "tipo_imovel": "Apartamento",
+    "area": "53,66",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787704660176_20250921_103947_0_EA00420325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00420325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00420325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 806528,
+        "timestamp": "20250921_103947"
+      },
+      {
+        "arquivo": "edital_8787704660176_20250921_103948_1_8787704660176.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787704660176.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787704660176.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1237843,
+        "timestamp": "20250921_103948"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "1444406527930",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444406527930",
+    "titulo": "",
+    "endereco": "ESTRADA MUNICIPAL DO MORRO GRANDE RUA 15",
+    "valor_minimo": "R$ 200.000,00",
+    "valor_avaliacao": "R$ 200.000,00",
+    "tipo_imovel": "Apartamento",
+    "area": "93,04",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444406527930_20250921_104000_0_1444406527930.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444406527930.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444406527930.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1396135,
+        "timestamp": "20250921_104000"
+      },
+      {
+        "arquivo": "edital_1444406527930_20250921_104001_1_EL00570225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00570225CPARE.PDF",
+        "caminho_edital": "/editais/EL00570225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1142057,
+        "timestamp": "20250921_104001"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787707793126",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787707793126",
+    "titulo": "",
+    "endereco": "RUA DOS COQUEIRAIS",
+    "valor_minimo": "R$ 167.000,00",
+    "valor_avaliacao": "R$ 98.963,30",
+    "tipo_imovel": "Apartamento",
+    "area": "38,69",
+    "quartos": "",
+    "vagas": "",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787707793126_20250921_104008_0_8787707793126.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787707793126.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787707793126.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1352485,
+        "timestamp": "20250921_104008"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8787708027664",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787708027664",
+    "titulo": "",
+    "endereco": "RUA DOS COQUEIRAIS",
+    "valor_minimo": "R$ 251.044,01",
+    "valor_avaliacao": "R$ 153.715,38",
+    "tipo_imovel": "Apartamento",
+    "area": "130,17",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787708027664_20250921_104015_0_8787708027664.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787708027664.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787708027664.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1315495,
+        "timestamp": "20250921_104015"
+      },
+      {
+        "arquivo": "edital_8787708027664_20250921_104016_1_EA00420325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00420325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00420325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 806528,
+        "timestamp": "20250921_104016"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787708620756",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787708620756",
+    "titulo": "",
+    "endereco": "RUA DOS COQUEIRAIS",
+    "valor_minimo": "R$ 150.000,00",
+    "valor_avaliacao": "R$ 174.699,47",
+    "tipo_imovel": "Apartamento",
+    "area": "130,17",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787708620756_20250921_104022_0_8787708620756.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787708620756.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787708620756.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1365473,
+        "timestamp": "20250921_104022"
+      },
+      {
+        "arquivo": "edital_8787708620756_20250921_104023_1_EL00580225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00580225CPARE.PDF",
+        "caminho_edital": "/editais/EL00580225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1045886,
+        "timestamp": "20250921_104023"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555536537464",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555536537464",
+    "titulo": "",
+    "endereco": "RUA DOUTORA APARECIDA FERNANDES DE JESUS",
+    "valor_minimo": "R$ 185.000,00",
+    "valor_avaliacao": "R$ 106.225,67",
+    "tipo_imovel": "Apartamento",
+    "area": "38,72",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555536537464_20250921_104030_0_8555536537464.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555536537464.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555536537464.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 895456,
+        "timestamp": "20250921_104030"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555536578551",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555536578551",
+    "titulo": "",
+    "endereco": "RUA DOUTORA APARECIDA FERNANDES DE JESUS",
+    "valor_minimo": "R$ 168.000,00",
+    "valor_avaliacao": "R$ 179.482,60",
+    "tipo_imovel": "Apartamento",
+    "area": "75,78",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555536578551_20250921_104036_0_EL00510225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00510225CPARE.PDF",
+        "caminho_edital": "/editais/EL00510225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1170208,
+        "timestamp": "20250921_104036"
+      },
+      {
+        "arquivo": "edital_8555536578551_20250921_104037_1_8555536578551.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555536578551.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555536578551.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 895390,
+        "timestamp": "20250921_104037"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555538034052",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555538034052",
+    "titulo": "",
+    "endereco": "RUA DOUTORA APARECIDA FERNANDES DE JESUS",
+    "valor_minimo": "R$ 188.000,00",
+    "valor_avaliacao": "R$ 113.629,74",
+    "tipo_imovel": "Apartamento",
+    "area": "75,78",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555538034052_20250921_104044_0_8555538034052.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555538034052.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555538034052.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 986527,
+        "timestamp": "20250921_104044"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8444413337031",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444413337031",
+    "titulo": "",
+    "endereco": "RUA DOUTORA APARECIDA FERNANDES DE JESUS DOMINGUES",
+    "valor_minimo": "R$ 217.000,00",
+    "valor_avaliacao": "R$ 136.584,86",
+    "tipo_imovel": "Apartamento",
+    "area": "45,11",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444413337031_20250921_104051_0_8444413337031.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444413337031.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444413337031.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1595981,
+        "timestamp": "20250921_104051"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555533168140",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555533168140",
+    "titulo": "",
+    "endereco": "RUA DOUTORA APARECIDA FERNANDES DE JESUS DOMINGUES",
+    "valor_minimo": "R$ 174.000,00",
+    "valor_avaliacao": "R$ 103.111,46",
+    "tipo_imovel": "Apartamento",
+    "area": "126,11",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555533168140_20250921_104058_0_8555533168140.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555533168140.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555533168140.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1357428,
+        "timestamp": "20250921_104058"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "1444407874537",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444407874537",
+    "titulo": "",
+    "endereco": "RUA MARIA JOSE CELESTINO SAAD",
+    "valor_minimo": "R$ 156.980,00",
+    "valor_avaliacao": "R$ 168.845,48",
+    "tipo_imovel": "Apartamento",
+    "area": "91,86",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444407874537_20250921_104105_0_1444407874537.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444407874537.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444407874537.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1523949,
+        "timestamp": "20250921_104105"
+      },
+      {
+        "arquivo": "edital_1444407874537_20250921_104106_1_EL00590225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00590225CPARE.PDF",
+        "caminho_edital": "/editais/EL00590225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1110930,
+        "timestamp": "20250921_104106"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "1444400610127",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444400610127",
+    "titulo": "",
+    "endereco": "RUA CAPANE",
+    "valor_minimo": "R$ 260.000,00",
+    "valor_avaliacao": "R$ 260.000,00",
+    "tipo_imovel": "Casa",
+    "area": "340,00",
+    "quartos": "",
+    "vagas": "",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444400610127_20250921_104112_0_EL00540225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00540225CPARE.PDF",
+        "caminho_edital": "/editais/EL00540225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1175036,
+        "timestamp": "20250921_104112"
+      },
+      {
+        "arquivo": "edital_1444400610127_20250921_104113_1_1444400610127.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444400610127.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444400610127.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1169081,
+        "timestamp": "20250921_104113"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555523095964",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555523095964",
+    "titulo": "",
+    "endereco": "RUA DELTA",
+    "valor_minimo": "R$ 250.000,00",
+    "valor_avaliacao": "R$ 159.328,58",
+    "tipo_imovel": "Apartamento",
+    "area": "69,20",
+    "quartos": "3",
+    "vagas": "",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555523095964_20250921_104119_0_8555523095964.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555523095964.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555523095964.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 995320,
+        "timestamp": "20250921_104119"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555539892818",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555539892818",
+    "titulo": "",
+    "endereco": "RUA RUA NAPOLES",
+    "valor_minimo": "R$ 230.000,00",
+    "valor_avaliacao": "R$ 132.870,66",
+    "tipo_imovel": "Apartamento",
+    "area": "127,86",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555539892818_20250921_104126_0_8555539892818.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555539892818.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555539892818.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 118363,
+        "timestamp": "20250921_104126"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8444416187618",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444416187618",
+    "titulo": "",
+    "endereco": "RUA NATALINA BONAVITA MIRIZOLA",
+    "valor_minimo": "R$ 142.000,00",
+    "valor_avaliacao": "R$ 86.687,14",
+    "tipo_imovel": "Apartamento",
+    "area": "67,41",
+    "quartos": "1",
+    "vagas": "",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444416187618_20250921_104133_0_8444416187618.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444416187618.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444416187618.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1364800,
+        "timestamp": "20250921_104133"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8444413257640",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444413257640",
+    "titulo": "",
+    "endereco": "ESTRADA MORRO GRANDE",
+    "valor_minimo": "R$ 187.000,00",
+    "valor_avaliacao": "R$ 117.702,16",
+    "tipo_imovel": "Apartamento",
+    "area": "43,70",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444413257640_20250921_104140_0_8444413257640.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444413257640.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444413257640.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1278354,
+        "timestamp": "20250921_104140"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555502299820",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555502299820",
+    "titulo": "",
+    "endereco": "ESTRADA MORRO GRANDE",
+    "valor_minimo": "R$ 210.000,00",
+    "valor_avaliacao": "R$ 123.753,66",
+    "tipo_imovel": "Apartamento",
+    "area": "43,70",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555502299820_20250921_104147_0_8555502299820.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555502299820.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555502299820.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 197448,
+        "timestamp": "20250921_104147"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555503067477",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555503067477",
+    "titulo": "",
+    "endereco": "ESTRADA MORRO GRANDE",
+    "valor_minimo": "R$ 200.000,00",
+    "valor_avaliacao": "R$ 108.794,43",
+    "tipo_imovel": "Apartamento",
+    "area": "44,33",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555503067477_20250921_104153_0_8555503067477.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555503067477.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555503067477.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 224728,
+        "timestamp": "20250921_104153"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555526785899",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555526785899",
+    "titulo": "",
+    "endereco": "ESTRADA MORRO GRANDE",
+    "valor_minimo": "R$ 180.000,00",
+    "valor_avaliacao": "R$ 106.667,03",
+    "tipo_imovel": "Apartamento",
+    "area": "43,70",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555526785899_20250921_104200_0_8555526785899.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555526785899.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555526785899.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1023117,
+        "timestamp": "20250921_104200"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555523460182",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555523460182",
+    "titulo": "",
+    "endereco": "ESTRADA MUNICIPAL DO MORRO GRANDE (RUA 15)",
+    "valor_minimo": "R$ 160.000,00",
+    "valor_avaliacao": "R$ 94.815,14",
+    "tipo_imovel": "Apartamento",
+    "area": "43,70",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555523460182_20250921_104207_0_8555523460182.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555523460182.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555523460182.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1103959,
+        "timestamp": "20250921_104207"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8444410115372",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444410115372",
+    "titulo": "",
+    "endereco": "RUA MARIA JOSE CELESTINO SAAD",
+    "valor_minimo": "R$ 172.877,20",
+    "valor_avaliacao": "R$ 106.769,72",
+    "tipo_imovel": "Apartamento",
+    "area": "99,30",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444410115372_20250921_104214_0_EA00410325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00410325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00410325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 754783,
+        "timestamp": "20250921_104214"
+      },
+      {
+        "arquivo": "edital_8444410115372_20250921_104214_1_8444410115372.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444410115372.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444410115372.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1443971,
+        "timestamp": "20250921_104214"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8444429615354",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444429615354",
+    "titulo": "",
+    "endereco": "RUA MEM DE SA",
+    "valor_minimo": "R$ 153.000,00",
+    "valor_avaliacao": "R$ 89.575,84",
+    "tipo_imovel": "Apartamento",
+    "area": "47,89",
+    "quartos": "",
+    "vagas": "",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444429615354_20250921_104221_0_8444429615354.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444429615354.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444429615354.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 977297,
+        "timestamp": "20250921_104221"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8444429980338",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444429980338",
+    "titulo": "",
+    "endereco": "RUA DOS COQUEIRAIS",
+    "valor_minimo": "R$ 219.000,00",
+    "valor_avaliacao": "R$ 219.000,00",
+    "tipo_imovel": "Apartamento",
+    "area": "116,25",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444429980338_20250921_104228_0_8444429980338.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444429980338.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444429980338.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1532873,
+        "timestamp": "20250921_104228"
+      },
+      {
+        "arquivo": "edital_8444429980338_20250921_104229_1_EL00580225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00580225CPARE.PDF",
+        "caminho_edital": "/editais/EL00580225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1045886,
+        "timestamp": "20250921_104229"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555528527560",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555528527560",
+    "titulo": "",
+    "endereco": "RUA DOS CANCOES",
+    "valor_minimo": "R$ 253.000,00",
+    "valor_avaliacao": "R$ 253.000,00",
+    "tipo_imovel": "Apartamento",
+    "area": "106,06",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555528527560_20250921_104235_0_EL00520225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00520225CPARE.PDF",
+        "caminho_edital": "/editais/EL00520225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1116941,
+        "timestamp": "20250921_104235"
+      },
+      {
+        "arquivo": "edital_8555528527560_20250921_104236_1_8555528527560.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555528527560.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555528527560.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 167075,
+        "timestamp": "20250921_104236"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555539080597",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555539080597",
+    "titulo": "",
+    "endereco": "R DOUTORA APARECIDA FERNANDES DE JESUS",
+    "valor_minimo": "R$ 170.500,00",
+    "valor_avaliacao": "R$ 101.037,38",
+    "tipo_imovel": "Apartamento",
+    "area": "80,28",
+    "quartos": "1",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555539080597_20250921_104243_0_8555539080597.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555539080597.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555539080597.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 985071,
+        "timestamp": "20250921_104243"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "1444407533799",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444407533799",
+    "titulo": "",
+    "endereco": "RUA AMEIXEIRAS",
+    "valor_minimo": "R$ 400.000,00",
+    "valor_avaliacao": "R$ 254.925,72",
+    "tipo_imovel": "Casa",
+    "area": "131,48",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444407533799_20250921_104250_0_1444407533799.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444407533799.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444407533799.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1768951,
+        "timestamp": "20250921_104250"
+      },
+      {
+        "arquivo": "edital_1444407533799_20250921_104251_1_EA00370325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00370325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00370325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 817041,
+        "timestamp": "20250921_104251"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "1787700701554",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1787700701554",
+    "titulo": "",
+    "endereco": "RUA DAS MORANGUEIRAS",
+    "valor_minimo": "R$ 274.267,05",
+    "valor_avaliacao": "R$ 274.267,05",
+    "tipo_imovel": "Casa",
+    "area": "190,18",
+    "quartos": "2",
+    "vagas": "2",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1787700701554_20250921_104257_0_1787700701554.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1787700701554.pdf",
+        "caminho_edital": "/editais/matricula/SP/1787700701554.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1388085,
+        "timestamp": "20250921_104257"
+      },
+      {
+        "arquivo": "edital_1787700701554_20250921_104258_1_EL00530225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00530225CPARE.PDF",
+        "caminho_edital": "/editais/EL00530225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1091436,
+        "timestamp": "20250921_104258"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555534559053",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555534559053",
+    "titulo": "",
+    "endereco": "RUA DOS COQUEIRAIS",
+    "valor_minimo": "R$ 415.000,00",
+    "valor_avaliacao": "R$ 264.485,43",
+    "tipo_imovel": "Casa",
+    "area": "239,20",
+    "quartos": "2",
+    "vagas": "2",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555534559053_20250921_104304_0_EA00420325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00420325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00420325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 806528,
+        "timestamp": "20250921_104304"
+      },
+      {
+        "arquivo": "edital_8555534559053_20250921_104305_1_8555534559053.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555534559053.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555534559053.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1322025,
+        "timestamp": "20250921_104305"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787708258283",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787708258283",
+    "titulo": "",
+    "endereco": "RUA DOS COQUEIRAIS",
+    "valor_minimo": "R$ 166.000,00",
+    "valor_avaliacao": "R$ 98.370,70",
+    "tipo_imovel": "Apartamento",
+    "area": "38,69",
+    "quartos": "",
+    "vagas": "",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787708258283_20250921_104312_0_8787708258283.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787708258283.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787708258283.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1324320,
+        "timestamp": "20250921_104312"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555535434157",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555535434157",
+    "titulo": "",
+    "endereco": "RUA DOUTORA APARECIDA FERNANDES DE JESUS",
+    "valor_minimo": "R$ 173.000,00",
+    "valor_avaliacao": "R$ 102.518,87",
+    "tipo_imovel": "Apartamento",
+    "area": "38,72",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555535434157_20250921_104319_0_8555535434157.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555535434157.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555535434157.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 928638,
+        "timestamp": "20250921_104319"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555536115187",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555536115187",
+    "titulo": "",
+    "endereco": "RUA DOUTORA APARECIDA FERNANDES DE JESUS",
+    "valor_minimo": "R$ 170.500,00",
+    "valor_avaliacao": "R$ 101.037,38",
+    "tipo_imovel": "Apartamento",
+    "area": "75,78",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555536115187_20250921_104325_0_8555536115187.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555536115187.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555536115187.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 882061,
+        "timestamp": "20250921_104325"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555539181822",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555539181822",
+    "titulo": "",
+    "endereco": "RUA DOUTORA APARECIDA FERNANDES DE JESUS",
+    "valor_minimo": "R$ 165.000,00",
+    "valor_avaliacao": "R$ 176.320,74",
+    "tipo_imovel": "Apartamento",
+    "area": "80,28",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555539181822_20250921_104332_0_EL00600225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00600225CPARE.PDF",
+        "caminho_edital": "/editais/EL00600225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1143756,
+        "timestamp": "20250921_104332"
+      },
+      {
+        "arquivo": "edital_8555539181822_20250921_104333_1_8555539181822.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555539181822.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555539181822.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 952582,
+        "timestamp": "20250921_104333"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555539463275",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555539463275",
+    "titulo": "",
+    "endereco": "RUA DOUTORA APARECIDA FERNANDES DE JESUS",
+    "valor_minimo": "R$ 180.000,00",
+    "valor_avaliacao": "R$ 106.667,03",
+    "tipo_imovel": "Apartamento",
+    "area": "103,12",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555539463275_20250921_104340_0_8555539463275.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555539463275.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555539463275.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1244524,
+        "timestamp": "20250921_104340"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555531723944",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555531723944",
+    "titulo": "",
+    "endereco": "RUA DOUTORA APARECIDA FERNANDES DE JESUS DOMINGUES",
+    "valor_minimo": "R$ 164.398,74",
+    "valor_avaliacao": "R$ 101.533,39",
+    "tipo_imovel": "Apartamento",
+    "area": "45,11",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555531723944_20250921_104347_0_8555531723944.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555531723944.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555531723944.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1033048,
+        "timestamp": "20250921_104347"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555536346146",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555536346146",
+    "titulo": "",
+    "endereco": "RUA DOUTORA APARECIDA FERNANDES DE JESUS DOMINGUES",
+    "valor_minimo": "R$ 176.000,00",
+    "valor_avaliacao": "R$ 104.296,65",
+    "tipo_imovel": "Apartamento",
+    "area": "38,72",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555536346146_20250921_104354_0_8555536346146.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555536346146.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555536346146.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 901976,
+        "timestamp": "20250921_104354"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555538062978",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555538062978",
+    "titulo": "",
+    "endereco": "RUA DOUTORA APARECIDA FERNANDES DE JESUS DOMINGUES",
+    "valor_minimo": "R$ 185.000,00",
+    "valor_avaliacao": "R$ 111.816,50",
+    "tipo_imovel": "Apartamento",
+    "area": "103,12",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555538062978_20250921_104400_0_8555538062978.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555538062978.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555538062978.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1068020,
+        "timestamp": "20250921_104400"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8027190090877",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8027190090877",
+    "titulo": "",
+    "endereco": "RUA POTENGI",
+    "valor_minimo": "R$ 355.000,00",
+    "valor_avaliacao": "R$ 226.246,58",
+    "tipo_imovel": "Apartamento",
+    "area": "161,84",
+    "quartos": "3",
+    "vagas": "",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8027190090877_20250921_104407_0_8027190090877.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8027190090877.pdf",
+        "caminho_edital": "/editais/matricula/SP/8027190090877.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1542663,
+        "timestamp": "20250921_104407"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8444402528400",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444402528400",
+    "titulo": "",
+    "endereco": "RUA POTENGI",
+    "valor_minimo": "R$ 178.000,00",
+    "valor_avaliacao": "R$ 109.933,58",
+    "tipo_imovel": "Apartamento",
+    "area": "72,94",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444402528400_20250921_104414_0_EA00370325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00370325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00370325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 817041,
+        "timestamp": "20250921_104414"
+      },
+      {
+        "arquivo": "edital_8444402528400_20250921_104415_1_8444402528400.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444402528400.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444402528400.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1901976,
+        "timestamp": "20250921_104415"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787709198438",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787709198438",
+    "titulo": "",
+    "endereco": "RUA AMERICO FLORIANO DE TOLEDO",
+    "valor_minimo": "R$ 211.000,00",
+    "valor_avaliacao": "R$ 127.531,25",
+    "tipo_imovel": "Apartamento",
+    "area": "44,64",
+    "quartos": "2",
+    "vagas": "09",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787709198438_20250921_104422_0_8787709198438.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787709198438.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787709198438.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1154277,
+        "timestamp": "20250921_104422"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8787715032210",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787715032210",
+    "titulo": "",
+    "endereco": "RUA FRIEDRICH KRISTIAN BERG",
+    "valor_minimo": "R$ 212.000,00",
+    "valor_avaliacao": "R$ 212.000,00",
+    "tipo_imovel": "Apartamento",
+    "area": "74,54",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787715032210_20250921_104428_0_EL00590225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00590225CPARE.PDF",
+        "caminho_edital": "/editais/EL00590225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1110930,
+        "timestamp": "20250921_104428"
+      },
+      {
+        "arquivo": "edital_8787715032210_20250921_104429_1_8787715032210.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787715032210.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787715032210.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1264856,
+        "timestamp": "20250921_104429"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787714466437",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787714466437",
+    "titulo": "",
+    "endereco": "RUA GLORIA MARIA LEONI LUNARDI",
+    "valor_minimo": "R$ 195.000,00",
+    "valor_avaliacao": "R$ 202.772,22",
+    "tipo_imovel": "Apartamento",
+    "area": "52,38",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787714466437_20250921_104436_0_EL00600225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00600225CPARE.PDF",
+        "caminho_edital": "/editais/EL00600225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1143756,
+        "timestamp": "20250921_104436"
+      },
+      {
+        "arquivo": "edital_8787714466437_20250921_104437_1_8787714466437.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787714466437.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787714466437.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1217535,
+        "timestamp": "20250921_104437"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787703011301",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787703011301",
+    "titulo": "",
+    "endereco": "RUA VEREADOR NELSON JOAQUIM DA SILVA",
+    "valor_minimo": "R$ 270.000,00",
+    "valor_avaliacao": "R$ 270.000,00",
+    "tipo_imovel": "Apartamento",
+    "area": "56,11",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787703011301_20250921_104443_0_EL00590225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00590225CPARE.PDF",
+        "caminho_edital": "/editais/EL00590225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1110930,
+        "timestamp": "20250921_104443"
+      },
+      {
+        "arquivo": "edital_8787703011301_20250921_104444_1_8787703011301.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787703011301.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787703011301.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1263222,
+        "timestamp": "20250921_104444"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787704074862",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787704074862",
+    "titulo": "",
+    "endereco": "RUA VEREADOR NELSON JOAQUIM DA SILVA",
+    "valor_minimo": "R$ 255.000,00",
+    "valor_avaliacao": "R$ 255.000,00",
+    "tipo_imovel": "Apartamento",
+    "area": "103,47",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787704074862_20250921_104451_0_EL00550225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00550225CPARE.PDF",
+        "caminho_edital": "/editais/EL00550225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1090655,
+        "timestamp": "20250921_104451"
+      },
+      {
+        "arquivo": "edital_8787704074862_20250921_104451_1_8787704074862.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787704074862.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787704074862.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1430421,
+        "timestamp": "20250921_104451"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787704367487",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787704367487",
+    "titulo": "",
+    "endereco": "RUA VEREADOR NELSON JOAQUIM DA SILVA",
+    "valor_minimo": "R$ 223.000,00",
+    "valor_avaliacao": "R$ 140.361,40",
+    "tipo_imovel": "Apartamento",
+    "area": "107,37",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787704367487_20250921_104458_0_8787704367487.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787704367487.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787704367487.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1061735,
+        "timestamp": "20250921_104458"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8787709827672",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787709827672",
+    "titulo": "",
+    "endereco": "RUA VEREADOR NELSON JOAQUIM DA SILVA",
+    "valor_minimo": "R$ 240.000,00",
+    "valor_avaliacao": "R$ 146.953,08",
+    "tipo_imovel": "Apartamento",
+    "area": "48,09",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787709827672_20250921_104505_0_8787709827672.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787709827672.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787709827672.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1367221,
+        "timestamp": "20250921_104505"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8787710294119",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787710294119",
+    "titulo": "",
+    "endereco": "RUA VEREADOR NELSON JOAQUIM DA SILVA",
+    "valor_minimo": "R$ 223.000,00",
+    "valor_avaliacao": "R$ 223.000,00",
+    "tipo_imovel": "Apartamento",
+    "area": "48,09",
+    "quartos": "",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787710294119_20250921_104512_0_EL00550225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00550225CPARE.PDF",
+        "caminho_edital": "/editais/EL00550225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1090694,
+        "timestamp": "20250921_104512"
+      },
+      {
+        "arquivo": "edital_8787710294119_20250921_104513_1_8787710294119.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787710294119.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787710294119.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1390162,
+        "timestamp": "20250921_104513"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8319100001517",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8319100001517",
+    "titulo": "",
+    "endereco": "AVENIDA DOUTOR ODAIR PACHECO PEDROSO",
+    "valor_minimo": "R$ 246.000,00",
+    "valor_avaliacao": "R$ 156.779,32",
+    "tipo_imovel": "Casa",
+    "area": "68,90",
+    "quartos": "2",
+    "vagas": "2",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8319100001517_20250921_104519_0_8319100001517.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8319100001517.pdf",
+        "caminho_edital": "/editais/matricula/SP/8319100001517.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1107079,
+        "timestamp": "20250921_104519"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555537606168",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555537606168",
+    "titulo": "",
+    "endereco": "AVENIDA DOUTOR ODAIR PACHECO PEDROSO",
+    "valor_minimo": "R$ 200.000,00",
+    "valor_avaliacao": "R$ 200.000,00",
+    "tipo_imovel": "Apartamento",
+    "area": "47,03",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555537606168_20250921_104526_0_EL00550225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00550225CPARE.PDF",
+        "caminho_edital": "/editais/EL00550225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1090694,
+        "timestamp": "20250921_104526"
+      },
+      {
+        "arquivo": "edital_8555537606168_20250921_104527_1_8555537606168.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555537606168.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555537606168.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 988768,
+        "timestamp": "20250921_104527"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555538083380",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555538083380",
+    "titulo": "",
+    "endereco": "AVENIDA DOUTOR ODAIR PACHECO PEDROSO",
+    "valor_minimo": "R$ 186.000,00",
+    "valor_avaliacao": "R$ 200.315,07",
+    "tipo_imovel": "Apartamento",
+    "area": "108,71",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555538083380_20250921_104534_0_EL00520225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00520225CPARE.PDF",
+        "caminho_edital": "/editais/EL00520225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1116941,
+        "timestamp": "20250921_104534"
+      },
+      {
+        "arquivo": "edital_8555538083380_20250921_104535_1_8555538083380.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555538083380.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555538083380.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1001302,
+        "timestamp": "20250921_104535"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555538459800",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555538459800",
+    "titulo": "",
+    "endereco": "RUA FELISBINO DE OLIVEIRA",
+    "valor_minimo": "R$ 186.438,59",
+    "valor_avaliacao": "R$ 112.686,00",
+    "tipo_imovel": "Apartamento",
+    "area": "45,36",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555538459800_20250921_104542_0_8555538459800.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555538459800.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555538459800.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 899126,
+        "timestamp": "20250921_104542"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555539392238",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555539392238",
+    "titulo": "",
+    "endereco": "RUA NAPOLES",
+    "valor_minimo": "R$ 315.000,00",
+    "valor_avaliacao": "R$ 192.875,92",
+    "tipo_imovel": "Apartamento",
+    "area": "191,85",
+    "quartos": "2",
+    "vagas": "2",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555539392238_20250921_104548_0_8555539392238.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555539392238.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555539392238.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 862706,
+        "timestamp": "20250921_104548"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8555500157815",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555500157815",
+    "titulo": "",
+    "endereco": "RUA MALGAXIE",
+    "valor_minimo": "R$ 243.445,36",
+    "valor_avaliacao": "R$ 243.445,36",
+    "tipo_imovel": "Apartamento",
+    "area": "124,90",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555500157815_20250921_104555_0_8555500157815.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555500157815.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555500157815.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1028883,
+        "timestamp": "20250921_104555"
+      },
+      {
+        "arquivo": "edital_8555500157815_20250921_104556_1_EL00560225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00560225CPARE.PDF",
+        "caminho_edital": "/editais/EL00560225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1119107,
+        "timestamp": "20250921_104556"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8555504579595",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8555504579595",
+    "titulo": "",
+    "endereco": "RUA UGANDA",
+    "valor_minimo": "R$ 519.855,32",
+    "valor_avaliacao": "R$ 318.309,75",
+    "tipo_imovel": "Casa",
+    "area": "227,75",
+    "quartos": "",
+    "vagas": "",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8555504579595_20250921_104602_0_8555504579595.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8555504579595.pdf",
+        "caminho_edital": "/editais/matricula/SP/8555504579595.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1175604,
+        "timestamp": "20250921_104602"
+      },
+      {
+        "arquivo": "edital_8555504579595_20250921_104603_1_EA00430325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00430325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00430325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 784442,
+        "timestamp": "20250921_104603"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "1444407322860",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444407322860",
+    "titulo": "",
+    "endereco": "AVENIDA DAS CRUZADAS",
+    "valor_minimo": "R$ 220.000,00",
+    "valor_avaliacao": "R$ 220.000,00",
+    "tipo_imovel": "Casa",
+    "area": "189,07",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444407322860_20250921_104610_0_EL00600225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00600225CPARE.PDF",
+        "caminho_edital": "/editais/EL00600225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1143756,
+        "timestamp": "20250921_104610"
+      },
+      {
+        "arquivo": "edital_1444407322860_20250921_104610_1_1444407322860.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444407322860.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444407322860.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1219736,
+        "timestamp": "20250921_104610"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8444420217151",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444420217151",
+    "titulo": "",
+    "endereco": "AVENIDA DAS CRUZADAS",
+    "valor_minimo": "R$ 180.000,00",
+    "valor_avaliacao": "R$ 106.667,03",
+    "tipo_imovel": "Apartamento",
+    "area": "44,15",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444420217151_20250921_104617_0_8444420217151.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444420217151.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444420217151.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1044609,
+        "timestamp": "20250921_104617"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8444424222907",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444424222907",
+    "titulo": "",
+    "endereco": "AVENIDA DAS CRUZADAS",
+    "valor_minimo": "R$ 200.000,00",
+    "valor_avaliacao": "R$ 120.882,70",
+    "tipo_imovel": "Apartamento",
+    "area": "76,50",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444424222907_20250921_104624_0_EA00420325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00420325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00420325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 806528,
+        "timestamp": "20250921_104624"
+      },
+      {
+        "arquivo": "edital_8444424222907_20250921_104625_1_8444424222907.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444424222907.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444424222907.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1095684,
+        "timestamp": "20250921_104625"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8444421416883",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444421416883",
+    "titulo": "",
+    "endereco": "RUA SANTOS DUMONT",
+    "valor_minimo": "R$ 243.000,00",
+    "valor_avaliacao": "R$ 148.789,99",
+    "tipo_imovel": "Casa",
+    "area": "104,13",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444421416883_20250921_104631_0_8444421416883.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444421416883.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444421416883.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1135302,
+        "timestamp": "20250921_104631"
+      },
+      {
+        "arquivo": "edital_8444421416883_20250921_104632_1_EA00360325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00360325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00360325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 775884,
+        "timestamp": "20250921_104632"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "1444420927398",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444420927398",
+    "titulo": "",
+    "endereco": "RUA SEGOVIA",
+    "valor_minimo": "R$ 553.000,00",
+    "valor_avaliacao": "R$ 616.104,04",
+    "tipo_imovel": "Casa",
+    "area": "177,88",
+    "quartos": "2",
+    "vagas": "",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444420927398_20250921_104638_0_EL00600225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00600225CPARE.PDF",
+        "caminho_edital": "/editais/EL00600225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1143756,
+        "timestamp": "20250921_104638"
+      },
+      {
+        "arquivo": "edital_1444420927398_20250921_104639_1_1444420927398.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444420927398.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444420927398.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1272745,
+        "timestamp": "20250921_104639"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "1444418675166",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444418675166",
+    "titulo": "",
+    "endereco": "ESTRADA LEME",
+    "valor_minimo": "R$ 275.000,00",
+    "valor_avaliacao": "R$ 284.384,87",
+    "tipo_imovel": "Casa",
+    "area": "132,63",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444418675166_20250921_104646_0_EL00530225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00530225CPARE.PDF",
+        "caminho_edital": "/editais/EL00530225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1091436,
+        "timestamp": "20250921_104646"
+      },
+      {
+        "arquivo": "edital_1444418675166_20250921_104647_1_1444418675166.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444418675166.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444418675166.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1219169,
+        "timestamp": "20250921_104647"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787702840134",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787702840134",
+    "titulo": "",
+    "endereco": "ESTRADA MORRO GRANDE",
+    "valor_minimo": "R$ 196.000,00",
+    "valor_avaliacao": "R$ 118.465,05",
+    "tipo_imovel": "Apartamento",
+    "area": "69,37",
+    "quartos": "1",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787702840134_20250921_104653_0_8787702840134.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787702840134.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787702840134.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1206176,
+        "timestamp": "20250921_104653"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "1444405493170",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444405493170",
+    "titulo": "",
+    "endereco": "RUA MANDAGUACU",
+    "valor_minimo": "R$ 754.633,00",
+    "valor_avaliacao": "R$ 414.700,54",
+    "tipo_imovel": "Casa",
+    "area": "500,00",
+    "quartos": "",
+    "vagas": "",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444405493170_20250921_104700_0_1444405493170.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444405493170.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444405493170.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 466801,
+        "timestamp": "20250921_104700"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8787705452666",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787705452666",
+    "titulo": "",
+    "endereco": "RUA NELSON RAINERI",
+    "valor_minimo": "R$ 223.000,00",
+    "valor_avaliacao": "R$ 134.784,21",
+    "tipo_imovel": "Apartamento",
+    "area": "42,69",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787705452666_20250921_104706_0_8787705452666.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787705452666.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787705452666.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1129182,
+        "timestamp": "20250921_104706"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8787706313937",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787706313937",
+    "titulo": "",
+    "endereco": "RUA NELSON RAINERI",
+    "valor_minimo": "R$ 220.000,00",
+    "valor_avaliacao": "R$ 132.970,97",
+    "tipo_imovel": "Apartamento",
+    "area": "42,69",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787706313937_20250921_104713_0_8787706313937.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787706313937.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787706313937.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1447915,
+        "timestamp": "20250921_104713"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8787707249710",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787707249710",
+    "titulo": "",
+    "endereco": "RUA NELSON RAINERI",
+    "valor_minimo": "R$ 191.527,50",
+    "valor_avaliacao": "R$ 195.339,99",
+    "tipo_imovel": "Apartamento",
+    "area": "84,77",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787707249710_20250921_104720_0_EL00510225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00510225CPARE.PDF",
+        "caminho_edital": "/editais/EL00510225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1170208,
+        "timestamp": "20250921_104720"
+      },
+      {
+        "arquivo": "edital_8787707249710_20250921_104720_1_8787707249710.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787707249710.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787707249710.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1472690,
+        "timestamp": "20250921_104720"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787707751920",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787707751920",
+    "titulo": "",
+    "endereco": "RUA NELSON RAINERI",
+    "valor_minimo": "R$ 185.000,00",
+    "valor_avaliacao": "R$ 199.653,00",
+    "tipo_imovel": "Apartamento",
+    "area": "48,02",
+    "quartos": "",
+    "vagas": "",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787707751920_20250921_104727_0_8787707751920.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787707751920.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787707751920.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1488236,
+        "timestamp": "20250921_104727"
+      },
+      {
+        "arquivo": "edital_8787707751920_20250921_104728_1_EL00570225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00570225CPARE.PDF",
+        "caminho_edital": "/editais/EL00570225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1142057,
+        "timestamp": "20250921_104728"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "8787708471092",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8787708471092",
+    "titulo": "",
+    "endereco": "RUA NELSON RAINERI",
+    "valor_minimo": "R$ 191.000,00",
+    "valor_avaliacao": "R$ 115.442,98",
+    "tipo_imovel": "Apartamento",
+    "area": "48,02",
+    "quartos": "2",
+    "vagas": "1",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8787708471092_20250921_104735_0_EA00360325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00360325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00360325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 775884,
+        "timestamp": "20250921_104735"
+      },
+      {
+        "arquivo": "edital_8787708471092_20250921_104736_1_8787708471092.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8787708471092.pdf",
+        "caminho_edital": "/editais/matricula/SP/8787708471092.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1469515,
+        "timestamp": "20250921_104736"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "1444414976714",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444414976714",
+    "titulo": "",
+    "endereco": "RUA BARTOLOMEU BUENO DA SILVA",
+    "valor_minimo": "R$ 1.328.000,00",
+    "valor_avaliacao": "R$ 1.328.000,00",
+    "tipo_imovel": "Casa",
+    "area": "252,80",
+    "quartos": "3",
+    "vagas": "",
+    "tipo_de_venda": "Leilão",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444414976714_20250921_104742_0_EL00550225CPARE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EL00550225CPARE.PDF",
+        "caminho_edital": "/editais/EL00550225CPARE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1090655,
+        "timestamp": "20250921_104742"
+      },
+      {
+        "arquivo": "edital_1444414976714_20250921_104743_1_1444414976714.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444414976714.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444414976714.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 3055251,
+        "timestamp": "20250921_104743"
+      }
+    ],
+    "total_editais": 2
+  },
+  {
+    "numero_imovel": "1444407565372",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=1444407565372",
+    "titulo": "",
+    "endereco": "RUA JOSE LUIZ NASCIMENTO",
+    "valor_minimo": "R$ 776.000,00",
+    "valor_avaliacao": "R$ 420.372,51",
+    "tipo_imovel": "Casa",
+    "area": "515,17",
+    "quartos": "",
+    "vagas": "",
+    "tipo_de_venda": "",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_1444407565372_20250921_104750_0_1444407565372.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/1444407565372.pdf",
+        "caminho_edital": "/editais/matricula/SP/1444407565372.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 402297,
+        "timestamp": "20250921_104750"
+      }
+    ],
+    "total_editais": 1
+  },
+  {
+    "numero_imovel": "8444419152882",
+    "url": "https://venda-imoveis.caixa.gov.br/sistema/detalhe-imovel.asp?hdnImovel=8444419152882",
+    "titulo": "",
+    "endereco": "ESTRADA DO TABOLEIRO VERDE",
+    "valor_minimo": "R$ 260.000,00",
+    "valor_avaliacao": "R$ 165.701,72",
+    "tipo_imovel": "Casa",
+    "area": "132,93",
+    "quartos": "2",
+    "vagas": "2",
+    "tipo_de_venda": "Licitação",
+    "edital_info": "Baixado",
+    "arquivos_baixados": [
+      {
+        "arquivo": "edital_8444419152882_20250921_104757_0_EA00390325CPVERE.PDF",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/EA00390325CPVERE.PDF",
+        "caminho_edital": "/editais/EA00390325CPVERE.PDF",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 820207,
+        "timestamp": "20250921_104757"
+      },
+      {
+        "arquivo": "edital_8444419152882_20250921_104757_1_8444419152882.pdf",
+        "url_original": "https://venda-imoveis.caixa.gov.br/editais/matricula/SP/8444419152882.pdf",
+        "caminho_edital": "/editais/matricula/SP/8444419152882.pdf",
+        "content_type": "application/pdf",
+        "tamanho_bytes": 1339605,
+        "timestamp": "20250921_104757"
+      }
+    ],
+    "total_editais": 2
+  }
+]
